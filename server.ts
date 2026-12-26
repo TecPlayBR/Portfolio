@@ -19,4 +19,6 @@ app.use((req, res, next) => {
   void initialization.then(() => next(), next);
 });
 
+app.use(express.static("public"));
+
 export default app;
