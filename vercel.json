@@ -2,5 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "express",
   "buildCommand": "npm run build:vercel",
-  "outputDirectory": "public"
+  "outputDirectory": ".",
+  "functions": {
+    "server.js": {
+      "includeFiles": "public/**"
+    }
+  }
 }
