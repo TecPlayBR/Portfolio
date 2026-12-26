@@ -1,4 +1,4 @@
-import { db } from "@db";
+import { db } from "../db/index";
 import { 
   users, 
   profile, 
@@ -13,7 +13,7 @@ import {
   type InsertProject,
   type Skill,
   type InsertSkill
-} from "@shared/schema";
+} from "../shared/schema";
 import { eq } from "drizzle-orm";
 import { randomUUID } from "crypto";
 
